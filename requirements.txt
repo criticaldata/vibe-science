@@ -1,0 +1,5 @@
+pandas
+requests     # part-1-get-titles-links-pubmed.py
+openpyxl     # reconcile-22sep.py (and reading the .xlsx files in data/)
+openai       # part3-chatgpt-review.py (needs OPENAI_API_KEY)
+python-dotenv  # part3-chatgpt-review.py (loads .env)

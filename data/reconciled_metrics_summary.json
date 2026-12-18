@@ -1,0 +1,1159 @@
+{
+  "prisma_scr_reconciled": {
+    "combined": {
+      "records_identified": 1486,
+      "duplicates_removed": 537,
+      "duplicates_breakdown": {
+        "against_pubmed_medline": 532,
+        "within_scopus_total": 5,
+        "within_scopus_puc_pass": 3,
+        "within_scopus_claude_2oct_pass": 2,
+        "note_cross_arm_overlap_with_pubmed_585_keyword_excluded": 3,
+        "cross_arm_overlap_records": [
+          "Silva 2024 (PMID 39224979, included via Scopus)",
+          "Mohamed 2025 (PMID 41014405, included via Scopus)",
+          "PMID 41052200 (excluded in both arms)"
+        ]
+      },
+      "records_screened_title_abstract": 949,
+      "records_excluded_title_abstract": 875,
+      "reports_sought_for_retrieval": 74,
+      "reports_not_retrieved_primary": 7,
+      "reports_not_retrieved_breakdown": {
+        "pubmed_arm": 0,
+        "scopus_arm_pass1_gpt5_5": 1,
+        "scopus_arm_pass2_claude": 6
+      },
+      "reports_assessed_for_eligibility_primary": 67,
+      "full_text_reports_excluded_primary": 34,
+      "studies_included": 33,
+      "reports_included": 33,
+      "zhang2025_classification_note": "Zhang 2025 (Scopus Pass 1 Inc28 #5, Chinese, DOI 10.11896/jsjkx.240700182 returning 404; English abstract only) is classified under reports not retrieved (7 total) rather than full-text exclusions (34 total), so zero abstract-only records sit in full-text exclusions."
+    },
+    "pubmed_arm": {
+      "search_date": "2025-12-06",
+      "date_window": "2023-01 to 2025-12 (2023:2025[pdat])",
+      "records_identified": 624,
+      "duplicates_removed": 0,
+      "excluded_keyword_filter": 585,
+      "passed_keyword_filter": 39,
+      "gpt5_1_raw_include": 26,
+      "gpt5_1_raw_exclude": 13,
+      "gpt5_1_trimmed_by_max_papers_20_cap": 6,
+      "gpt5_1_post_cap_include": 20,
+      "gpt5_1_post_cap_exclude": 19,
+      "excluded_at_title_abstract_human_reconciled": 18,
+      "total_excluded_before_full_text": 603,
+      "reports_sought_for_retrieval": 21,
+      "reports_not_retrieved": 0,
+      "reports_assessed_for_eligibility": 21,
+      "full_text_reports_excluded": 3,
+      "full_text_exclusions_list": [
+        {
+          "pmid": 40892627,
+          "label": "PRIME 2.0 (Kagiyama 2025)",
+          "reason": "Diagnostic imaging AI checklist outside scope"
+        },
+        {
+          "pmid": 40640994,
+          "label": "Scenario-Based Forecasting of ChatGPT Role as a Research Assistant in Nursing by 2030 (Al-Moteri 2025)",
+          "reason": "Horizon-scanning scenario forecast; not an empirical evaluation or governance analysis of research integrity"
+        },
+        {
+          "pmid": 37284995,
+          "label": "Passive Contribution of ChatGPT to Scientific Papers (Rahimi 2023)",
+          "reason": "Excluded article type: Letter (PubMed PublicationType: Letter)"
+        }
+      ],
+      "studies_included": 18
+    },
+    "scopus_arm": {
+      "search_date": "2026-09-23",
+      "raw_export_date": "2026-09-29",
+      "date_window": "2023 to 2025",
+      "records_identified": 862,
+      "duplicates_removed": 537,
+      "unique_records_screened": 325,
+      "gpt5_5_pass1_passed": 28,
+      "gpt5_5_pass1_excluded": 297,
+      "claude_pass2_agreed_excluded": 272,
+      "claude_pass2_flagged": 25,
+      "claude_pass2_flagged_breakdown": {
+        "include_flags": 8,
+        "unsure_flags_unique": 17
+      },
+      "reports_sought_for_retrieval": 53,
+      "reports_sought_breakdown": {
+        "pass1_gpt5_5": 28,
+        "pass2_claude": 25
+      },
+      "reports_not_retrieved_primary": 7,
+      "reports_not_retrieved_breakdown_primary": {
+        "pass1_gpt5_5": 1,
+        "pass2_claude": 6,
+        "non_english_paywalled_or_unavailable": 4,
+        "english_paywalled": 2,
+        "proceedings_pdf_unavailable": 1
+      },
+      "reports_not_retrieved_pass1": [
+        "Zhang 2025 (Inc28 #5, Chinese, DOI 10.11896/jsjkx.240700182 404, English abstract only)"
+      ],
+      "reports_not_retrieved_ids_pass2": [
+        24,
+        60,
+        195,
+        238,
+        257,
+        290
+      ],
+      "reports_assessed_for_eligibility_primary": 46,
+      "reports_assessed_breakdown_primary": {
+        "pass1_gpt5_5": 27,
+        "pass2_claude": 19
+      },
+      "full_text_reports_excluded_primary": 31,
+      "full_text_excluded_breakdown_primary": {
+        "pass1_gpt5_5": 15,
+        "pass2_claude": 16,
+        "criteria_mismatch": 30,
+        "editorial_excluded_type": 1
+      },
+      "studies_included": 15,
+      "studies_included_breakdown": {
+        "pass1_gpt5_5_june": 6,
+        "pass1_gpt5_5_sep25_puc": 5,
+        "pass1_gpt5_5_sep26_gains": 1,
+        "pass2_claude_oct2": 3
+      }
+    }
+  },
+  "part3_script_honesty_audit": {
+    "bibliography_pmids_in_script": [
+      41013533,
+      40653157,
+      40124128,
+      38239338
+    ],
+    "force_include_fired": false,
+    "force_include_note": "All 4 BIBLIOGRAPHY_PMIDS natively received Include (Relevance_Score=8) from GPT-5.1; force-include overwrite never executed, and all 4 were above the score-7 trim cutoff.",
+    "max_papers_20_trimming_fired": true,
+    "trimmed_count": 6,
+    "trimmed_pmids": [
+      {
+        "pmid": 41078570,
+        "score": 6,
+        "final_human": "EXCLUDE",
+        "title": "Artificial intelligence in osteoarthritis research: summary of the 2025 OARSI pre-congress workshop."
+      },
+      {
+        "pmid": 40916960,
+        "score": 6,
+        "final_human": "EXCLUDE",
+        "title": "[Proposal for Responsible Use of Generative Artificial Intelligence in Medical Practice]."
+      },
+      {
+        "pmid": 40794017,
+        "score": 6,
+        "final_human": "EXCLUDE",
+        "title": "Ethical Awareness in the Use of Large Language Models: Development and Validation of a Scale"
+      },
+      {
+        "pmid": 40171241,
+        "score": 6,
+        "final_human": "EXCLUDE",
+        "title": "Utilizing large language models for gastroenterology research: a conceptual framework."
+      },
+      {
+        "pmid": 39828224,
+        "score": 7,
+        "final_human": "INCLUDE",
+        "title": "Using artificial intelligence to semi-automate trustworthiness assessment of randomized controlled trials: a case study. (Au et al. 2025)"
+      },
+      {
+        "pmid": 39579215,
+        "score": 7,
+        "final_human": "EXCLUDE",
+        "title": "Large language models in neurosurgery: a systematic review and meta-analysis."
+      }
+    ]
+  },
+  "inter_reviewer_agreement_pubmed_39": {
+    "contingency_3x2": {
+      "R1_INCLUDE_R2_INCLUDE": 5,
+      "R1_INCLUDE_R2_EXCLUDE": 12,
+      "R1_INCLUDE_R2_MAYBE": 1,
+      "R1_EXCLUDE_R2_INCLUDE": 3,
+      "R1_EXCLUDE_R2_EXCLUDE": 12,
+      "R1_EXCLUDE_R2_MAYBE": 6
+    },
+    "exact_3cat_raw_agreement": {
+      "k": 17,
+      "n": 39,
+      "proportion": 0.4359,
+      "percent": 43.6,
+      "ci95_proportion": [
+        0.2781,
+        0.6038
+      ],
+      "ci95_percent": [
+        27.8,
+        60.4
+      ]
+    },
+    "exact_3cat_raw_agreement_if_tao_corrected": {
+      "k": 18,
+      "n": 39,
+      "proportion": 0.4615,
+      "percent": 46.2,
+      "ci95_proportion": [
+        0.3009,
+        0.6282
+      ],
+      "ci95_percent": [
+        30.1,
+        62.8
+      ]
+    },
+    "treatments": {
+      "maybe_as_include": {
+        "raw_agreement": {
+          "k": 18,
+          "n": 39,
+          "proportion": 0.4615,
+          "percent": 46.2,
+          "ci95_proportion": [
+            0.3009,
+            0.6282
+          ],
+          "ci95_percent": [
+            30.1,
+            62.8
+          ]
+        },
+        "cohens_kappa": {
+          "n": 39,
+          "po": 0.4615,
+          "pe": 0.5089,
+          "kappa": -0.0964,
+          "se": 0.1568,
+          "ci95_analytical": [
+            -0.4036,
+            0.2109
+          ]
+        },
+        "gwets_ac1": {
+          "n": 39,
+          "po": 0.4615,
+          "pe": 0.4882,
+          "ac1": -0.052,
+          "se": 0.1697,
+          "ci95_z": [
+            -0.3847,
+            0.2807
+          ],
+          "ci95_t": [
+            -0.3956,
+            0.2916
+          ]
+        },
+        "bootstrap": {
+          "resamples": 10000,
+          "seed": 42,
+          "kappa_ci95_bootstrap": [
+            -0.3984,
+            0.2127
+          ],
+          "ac1_ci95_bootstrap": [
+            -0.381,
+            0.2852
+          ]
+        }
+      },
+      "maybe_as_exclude": {
+        "raw_agreement": {
+          "k": 23,
+          "n": 39,
+          "proportion": 0.5897,
+          "percent": 59.0,
+          "ci95_proportion": [
+            0.421,
+            0.7443
+          ],
+          "ci95_percent": [
+            42.1,
+            74.4
+          ]
+        },
+        "cohens_kappa": {
+          "n": 39,
+          "po": 0.5897,
+          "pe": 0.5227,
+          "kappa": 0.1405,
+          "se": 0.1358,
+          "ci95_analytical": [
+            -0.1256,
+            0.4066
+          ]
+        },
+        "gwets_ac1": {
+          "n": 39,
+          "po": 0.5897,
+          "pe": 0.4444,
+          "ac1": 0.2615,
+          "se": 0.1698,
+          "ci95_z": [
+            -0.0713,
+            0.5944
+          ],
+          "ci95_t": [
+            -0.0823,
+            0.6053
+          ]
+        },
+        "bootstrap": {
+          "resamples": 10000,
+          "seed": 42,
+          "kappa_ci95_bootstrap": [
+            -0.1286,
+            0.4066
+          ],
+          "ac1_ci95_bootstrap": [
+            -0.0775,
+            0.5721
+          ]
+        }
+      },
+      "maybe_dropped": {
+        "raw_agreement": {
+          "k": 17,
+          "n": 32,
+          "proportion": 0.5312,
+          "percent": 53.1,
+          "ci95_proportion": [
+            0.3474,
+            0.7091
+          ],
+          "ci95_percent": [
+            34.7,
+            70.9
+          ]
+        },
+        "cohens_kappa": {
+          "n": 32,
+          "po": 0.5312,
+          "pe": 0.4844,
+          "kappa": 0.0909,
+          "se": 0.1465,
+          "ci95_analytical": [
+            -0.1963,
+            0.3781
+          ]
+        },
+        "gwets_ac1": {
+          "n": 32,
+          "po": 0.5312,
+          "pe": 0.4761,
+          "ac1": 0.1053,
+          "se": 0.1901,
+          "ci95_z": [
+            -0.2674,
+            0.478
+          ],
+          "ci95_t": [
+            -0.2825,
+            0.4931
+          ]
+        },
+        "bootstrap": {
+          "resamples": 10000,
+          "seed": 42,
+          "kappa_ci95_bootstrap": [
+            -0.2075,
+            0.375
+          ],
+          "ac1_ci95_bootstrap": [
+            -0.25,
+            0.4638
+          ]
+        }
+      }
+    },
+    "reference_comparisons": {
+      "r1_vs_gpt5_1_post_trim": {
+        "raw_agreement": {
+          "k": 35,
+          "n": 39,
+          "proportion": 0.8974,
+          "percent": 89.7,
+          "ci95_proportion": [
+            0.7578,
+            0.9713
+          ],
+          "ci95_percent": [
+            75.8,
+            97.1
+          ]
+        },
+        "cohens_kappa": {
+          "n": 39,
+          "po": 0.8974,
+          "pe": 0.499,
+          "kappa": 0.7953,
+          "se": 0.0965,
+          "ci95_analytical": [
+            0.6062,
+            0.9843
+          ]
+        },
+        "gwets_ac1": {
+          "n": 39,
+          "po": 0.8974,
+          "pe": 0.4997,
+          "ac1": 0.795,
+          "se": 0.0984,
+          "ci95_z": [
+            0.6022,
+            0.9879
+          ],
+          "ci95_t": [
+            0.5958,
+            0.9942
+          ]
+        }
+      },
+      "r2_maybe_as_include_vs_gpt5_1_post_trim": {
+        "raw_agreement": {
+          "k": 20,
+          "n": 39,
+          "proportion": 0.5128,
+          "percent": 51.3,
+          "ci95_proportion": [
+            0.3478,
+            0.6758
+          ],
+          "ci95_percent": [
+            34.8,
+            67.6
+          ]
+        },
+        "cohens_kappa": {
+          "n": 39,
+          "po": 0.5128,
+          "pe": 0.497,
+          "kappa": 0.0314,
+          "se": 0.1547,
+          "ci95_analytical": [
+            -0.2718,
+            0.3346
+          ]
+        },
+        "gwets_ac1": {
+          "n": 39,
+          "po": 0.5128,
+          "pe": 0.4947,
+          "ac1": 0.0358,
+          "se": 0.1652,
+          "ci95_z": [
+            -0.2879,
+            0.3595
+          ],
+          "ci95_t": [
+            -0.2986,
+            0.3701
+          ]
+        }
+      }
+    }
+  },
+  "llm_screening_performance": {
+    "gpt5_1_pubmed_39_post_trim_vs_final_inclusion": {
+      "n": 39,
+      "tp": 17,
+      "fp": 3,
+      "tn": 18,
+      "fn": 1,
+      "sensitivity": {
+        "k": 17,
+        "n": 18,
+        "proportion": 0.9444,
+        "percent": 94.4,
+        "ci95_proportion": [
+          0.7271,
+          0.9986
+        ],
+        "ci95_percent": [
+          72.7,
+          99.9
+        ]
+      },
+      "specificity": {
+        "k": 18,
+        "n": 21,
+        "proportion": 0.8571,
+        "percent": 85.7,
+        "ci95_proportion": [
+          0.6366,
+          0.9695
+        ],
+        "ci95_percent": [
+          63.7,
+          97.0
+        ]
+      },
+      "ppv": {
+        "k": 17,
+        "n": 20,
+        "proportion": 0.85,
+        "percent": 85.0,
+        "ci95_proportion": [
+          0.6211,
+          0.9679
+        ],
+        "ci95_percent": [
+          62.1,
+          96.8
+        ]
+      },
+      "npv": {
+        "k": 18,
+        "n": 19,
+        "proportion": 0.9474,
+        "percent": 94.7,
+        "ci95_proportion": [
+          0.7397,
+          0.9987
+        ],
+        "ci95_percent": [
+          74.0,
+          99.9
+        ]
+      },
+      "accuracy": {
+        "k": 35,
+        "n": 39,
+        "proportion": 0.8974,
+        "percent": 89.7,
+        "ci95_proportion": [
+          0.7578,
+          0.9713
+        ],
+        "ci95_percent": [
+          75.8,
+          97.1
+        ]
+      }
+    },
+    "gpt5_1_pubmed_39_raw_pre_trim_vs_final_inclusion": {
+      "n": 39,
+      "tp": 18,
+      "fp": 8,
+      "tn": 13,
+      "fn": 0,
+      "sensitivity": {
+        "k": 18,
+        "n": 18,
+        "proportion": 1.0,
+        "percent": 100.0,
+        "ci95_proportion": [
+          0.8147,
+          1.0
+        ],
+        "ci95_percent": [
+          81.5,
+          100.0
+        ]
+      },
+      "specificity": {
+        "k": 13,
+        "n": 21,
+        "proportion": 0.619,
+        "percent": 61.9,
+        "ci95_proportion": [
+          0.3844,
+          0.8189
+        ],
+        "ci95_percent": [
+          38.4,
+          81.9
+        ]
+      },
+      "ppv": {
+        "k": 18,
+        "n": 26,
+        "proportion": 0.6923,
+        "percent": 69.2,
+        "ci95_proportion": [
+          0.4821,
+          0.8567
+        ],
+        "ci95_percent": [
+          48.2,
+          85.7
+        ]
+      },
+      "npv": {
+        "k": 13,
+        "n": 13,
+        "proportion": 1.0,
+        "percent": 100.0,
+        "ci95_proportion": [
+          0.7529,
+          1.0
+        ],
+        "ci95_percent": [
+          75.3,
+          100.0
+        ]
+      },
+      "accuracy": {
+        "k": 31,
+        "n": 39,
+        "proportion": 0.7949,
+        "percent": 79.5,
+        "ci95_proportion": [
+          0.6354,
+          0.907
+        ],
+        "ci95_percent": [
+          63.5,
+          90.7
+        ]
+      }
+    },
+    "gpt5_1_pubmed_39_post_trim_vs_fulltext_eligible": {
+      "n": 39,
+      "tp": 20,
+      "fp": 0,
+      "tn": 18,
+      "fn": 1,
+      "sensitivity": {
+        "k": 20,
+        "n": 21,
+        "proportion": 0.9524,
+        "percent": 95.2,
+        "ci95_proportion": [
+          0.7618,
+          0.9988
+        ],
+        "ci95_percent": [
+          76.2,
+          99.9
+        ]
+      },
+      "specificity": {
+        "k": 18,
+        "n": 18,
+        "proportion": 1.0,
+        "percent": 100.0,
+        "ci95_proportion": [
+          0.8147,
+          1.0
+        ],
+        "ci95_percent": [
+          81.5,
+          100.0
+        ]
+      },
+      "ppv": {
+        "k": 20,
+        "n": 20,
+        "proportion": 1.0,
+        "percent": 100.0,
+        "ci95_proportion": [
+          0.8316,
+          1.0
+        ],
+        "ci95_percent": [
+          83.2,
+          100.0
+        ]
+      },
+      "npv": {
+        "k": 18,
+        "n": 19,
+        "proportion": 0.9474,
+        "percent": 94.7,
+        "ci95_proportion": [
+          0.7397,
+          0.9987
+        ],
+        "ci95_percent": [
+          74.0,
+          99.9
+        ]
+      },
+      "accuracy": {
+        "k": 38,
+        "n": 39,
+        "proportion": 0.9744,
+        "percent": 97.4,
+        "ci95_proportion": [
+          0.8652,
+          0.9994
+        ],
+        "ci95_percent": [
+          86.5,
+          99.9
+        ]
+      }
+    },
+    "gpt5_1_pubmed_39_raw_pre_trim_vs_fulltext_eligible": {
+      "n": 39,
+      "tp": 21,
+      "fp": 5,
+      "tn": 13,
+      "fn": 0,
+      "sensitivity": {
+        "k": 21,
+        "n": 21,
+        "proportion": 1.0,
+        "percent": 100.0,
+        "ci95_proportion": [
+          0.8389,
+          1.0
+        ],
+        "ci95_percent": [
+          83.9,
+          100.0
+        ]
+      },
+      "specificity": {
+        "k": 13,
+        "n": 18,
+        "proportion": 0.7222,
+        "percent": 72.2,
+        "ci95_proportion": [
+          0.4652,
+          0.9031
+        ],
+        "ci95_percent": [
+          46.5,
+          90.3
+        ]
+      },
+      "ppv": {
+        "k": 21,
+        "n": 26,
+        "proportion": 0.8077,
+        "percent": 80.8,
+        "ci95_proportion": [
+          0.6065,
+          0.9345
+        ],
+        "ci95_percent": [
+          60.7,
+          93.5
+        ]
+      },
+      "npv": {
+        "k": 13,
+        "n": 13,
+        "proportion": 1.0,
+        "percent": 100.0,
+        "ci95_proportion": [
+          0.7529,
+          1.0
+        ],
+        "ci95_percent": [
+          75.3,
+          100.0
+        ]
+      },
+      "accuracy": {
+        "k": 34,
+        "n": 39,
+        "proportion": 0.8718,
+        "percent": 87.2,
+        "ci95_proportion": [
+          0.7257,
+          0.957
+        ],
+        "ci95_percent": [
+          72.6,
+          95.7
+        ]
+      }
+    },
+    "gpt5_5_scopus_325_unique_apparent_vs_final_inclusion": {
+      "n": 325,
+      "tp": 12,
+      "fp": 16,
+      "tn": 294,
+      "fn": 3,
+      "sensitivity": {
+        "k": 12,
+        "n": 15,
+        "proportion": 0.8,
+        "percent": 80.0,
+        "ci95_proportion": [
+          0.5191,
+          0.9567
+        ],
+        "ci95_percent": [
+          51.9,
+          95.7
+        ]
+      },
+      "specificity": {
+        "k": 294,
+        "n": 310,
+        "proportion": 0.9484,
+        "percent": 94.8,
+        "ci95_proportion": [
+          0.9175,
+          0.9702
+        ],
+        "ci95_percent": [
+          91.8,
+          97.0
+        ]
+      },
+      "ppv": {
+        "k": 12,
+        "n": 28,
+        "proportion": 0.4286,
+        "percent": 42.9,
+        "ci95_proportion": [
+          0.2446,
+          0.6282
+        ],
+        "ci95_percent": [
+          24.5,
+          62.8
+        ]
+      },
+      "npv": {
+        "k": 294,
+        "n": 297,
+        "proportion": 0.9899,
+        "percent": 99.0,
+        "ci95_proportion": [
+          0.9708,
+          0.9979
+        ],
+        "ci95_percent": [
+          97.1,
+          99.8
+        ]
+      },
+      "accuracy": {
+        "k": 306,
+        "n": 325,
+        "proportion": 0.9415,
+        "percent": 94.2,
+        "ci95_proportion": [
+          0.9102,
+          0.9644
+        ],
+        "ci95_percent": [
+          91.0,
+          96.4
+        ]
+      }
+    },
+    "claude_2oct_scopus_297_unique_gpt5_5_exclusions": {
+      "n_screened_unique": 297,
+      "agreed_excluded": {
+        "k": 272,
+        "n": 297,
+        "proportion": 0.9158,
+        "percent": 91.6,
+        "ci95_proportion": [
+          0.8782,
+          0.9448
+        ],
+        "ci95_percent": [
+          87.8,
+          94.5
+        ]
+      },
+      "flagged_total": {
+        "k": 25,
+        "n": 297,
+        "proportion": 0.0842,
+        "percent": 8.4,
+        "ci95_proportion": [
+          0.0552,
+          0.1218
+        ],
+        "ci95_percent": [
+          5.5,
+          12.2
+        ]
+      },
+      "ppv_all_flagged": {
+        "k": 3,
+        "n": 25,
+        "proportion": 0.12,
+        "percent": 12.0,
+        "ci95_proportion": [
+          0.0255,
+          0.3122
+        ],
+        "ci95_percent": [
+          2.5,
+          31.2
+        ]
+      },
+      "ppv_include_flags": {
+        "k": 3,
+        "n": 8,
+        "proportion": 0.375,
+        "percent": 37.5,
+        "ci95_proportion": [
+          0.0852,
+          0.7551
+        ],
+        "ci95_percent": [
+          8.5,
+          75.5
+        ]
+      },
+      "ppv_unsure_flags": {
+        "k": 0,
+        "n": 17,
+        "proportion": 0.0,
+        "percent": 0.0,
+        "ci95_proportion": [
+          0.0,
+          0.1951
+        ],
+        "ci95_percent": [
+          0.0,
+          19.5
+        ]
+      },
+      "incremental_recall_gain_scopus_arm": {
+        "k": 3,
+        "n": 15,
+        "proportion": 0.2,
+        "percent": 20.0,
+        "ci95_proportion": [
+          0.0433,
+          0.4809
+        ],
+        "ci95_percent": [
+          4.3,
+          48.1
+        ]
+      },
+      "share_of_all_33_included": {
+        "k": 3,
+        "n": 33,
+        "proportion": 0.0909,
+        "percent": 9.1,
+        "ci95_proportion": [
+          0.0192,
+          0.2433
+        ],
+        "ci95_percent": [
+          1.9,
+          24.3
+        ]
+      },
+      "claude_fulltext_triage_on_25_unique": {
+        "claude_include_human_include": 3,
+        "claude_include_human_exclude": 2,
+        "claude_unsure_human_exclude": 1,
+        "claude_exclude_human_exclude": 19
+      }
+    }
+  },
+  "included_studies_33_characteristics": {
+    "by_table_s5_design_as_submitted": {
+      "empirical_total": 11,
+      "non_empirical_total": 22,
+      "breakdown": {
+        "Evaluation": 8,
+        "Review": 6,
+        "Conceptual": 4,
+        "Commentary": 3,
+        "Guideline": 3,
+        "Protocol": 2,
+        "Framework": 2,
+        "Perspective": 2,
+        "Experimental": 1,
+        "Audit": 1,
+        "Qualitative": 1
+      }
+    },
+    "by_verified_design_after_chengA_fix": {
+      "cheng_a_2025_correction": "Cheng A 2025 (Adv Simul) is a recommendations/framework article, not an empirical Evaluation.",
+      "primary_empirical_strict": 10,
+      "primary_empirical_including_tao_adoption_survey": 11,
+      "reviews_secondary_synthesis": 6,
+      "guidelines_frameworks_protocols": 8,
+      "commentaries_perspectives_conceptual": 9
+    },
+    "by_primary_domain": {
+      "Transparency": 13,
+      "Hallucination": 9,
+      "Peer Review": 8,
+      "Reproducibility": 2,
+      "Cascade": 1
+    },
+    "by_all_domain_tags": {
+      "Transparency": 22,
+      "Peer Review": 10,
+      "Hallucination": 9,
+      "Reproducibility": 7,
+      "Cascade": 2
+    },
+    "by_year": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 25,
+      "2026": 2
+    },
+    "delta_24_to_33": {
+      "prior_16aug_count": 24,
+      "removed": [
+        "Rahimi F 2023 (PMID 37284995, Letter)"
+      ],
+      "relabelled": [
+        "Hosseini 2023 -> Hosseini 2025 (PMID 40124128)"
+      ],
+      "added_pubmed_22sep": [
+        "Au LS 2025 (PMID 39828224)"
+      ],
+      "added_scopus_pass1_25_26sep": [
+        "Adel A 2025",
+        "Ahn S 2025",
+        "Zwillenberg J 2025",
+        "Spector-Bagdady K 2025",
+        "Aljamaan F 2024",
+        "Hieronimus B 2025 (GAINS)"
+      ],
+      "added_scopus_pass2_02oct": [
+        "Yun HS 2023",
+        "Cheng PJ 2026",
+        "Soula MB 2025"
+      ],
+      "final_count": 33,
+      "domain_shift_primary": {
+        "Hallucination": {
+          "before_24": 3,
+          "after_33": 9,
+          "delta": 6
+        },
+        "Transparency": {
+          "before_24": 8,
+          "after_33": 13,
+          "delta": 5
+        },
+        "Peer Review": {
+          "before_24": 10,
+          "after_33": 8,
+          "delta": -2
+        },
+        "Reproducibility": {
+          "before_24": 2,
+          "after_33": 2,
+          "delta": 0
+        },
+        "Cascade": {
+          "before_24": 1,
+          "after_33": 1,
+          "delta": 0
+        }
+      }
+    }
+  },
+  "salvagno_2024_background_survey": {
+    "id_in_all299": 177,
+    "pmid": 39178224,
+    "pmcid": "PMC11343420",
+    "doi": "10.1371/journal.pone.0309208",
+    "journal": "PLOS ONE",
+    "year": 2024,
+    "emails_sent": 4302,
+    "respondents_final_analysis": 236,
+    "response_rate_pct": 5.5,
+    "respondents_usage_section": 229,
+    "formal_ai_training_pct": "<1% (2/229)",
+    "used_ai_in_scientific_content_creation": {
+      "k": 55,
+      "n": 229,
+      "proportion": 0.2402,
+      "percent": 24.0,
+      "ci95_proportion": [
+        0.1864,
+        0.3009
+      ],
+      "ci95_percent": [
+        18.6,
+        30.1
+      ]
+    },
+    "used_chatbot_without_acknowledgment": {
+      "k": 8,
+      "n": 51,
+      "proportion": 0.1569,
+      "percent": 15.7,
+      "ci95_proportion": [
+        0.0702,
+        0.2859
+      ],
+      "ci95_percent": [
+        7.0,
+        28.6
+      ]
+    },
+    "cited_content_errors_as_challenge": {
+      "k": 190,
+      "n": 226,
+      "proportion": 0.8407,
+      "percent": 84.1,
+      "ci95_proportion": [
+        0.7864,
+        0.8859
+      ],
+      "ci95_percent": [
+        78.6,
+        88.6
+      ]
+    },
+    "cited_ethical_aspects_as_challenge": {
+      "k": 150,
+      "n": 226,
+      "proportion": 0.6637,
+      "percent": 66.4,
+      "ci95_proportion": [
+        0.5981,
+        0.725
+      ],
+      "ci95_percent": [
+        59.8,
+        72.5
+      ]
+    },
+    "cited_privacy_aspects_as_challenge": {
+      "k": 81,
+      "n": 226,
+      "proportion": 0.3584,
+      "percent": 35.8,
+      "ci95_proportion": [
+        0.2959,
+        0.4247
+      ],
+      "ci95_percent": [
+        29.6,
+        42.5
+      ]
+    },
+    "believe_always_distinguish_human_vs_ai": {
+      "k": 7,
+      "n": 226,
+      "proportion": 0.031,
+      "percent": 3.1,
+      "ci95_proportion": [
+        0.0125,
+        0.0628
+      ],
+      "ci95_percent": [
+        1.2,
+        6.3
+      ]
+    }
+  }
+}
